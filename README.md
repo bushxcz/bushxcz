@@ -7,12 +7,9 @@
 
 ---
 
-### 🧠 About Me  
-💻 I’m a **Frontend Developer** who loves creating interactive and aesthetic web experiences.  
-⚡ Currently exploring **Backend and Web3** to become full-stack.  
-🎯 My code philosophy — *“Make it functional, then make it beautiful.”*  
-📚 Always learning, always improving.  
-
+###  About Me  
+ I’m a **Full stack developer and UI/UX designer** who loves creating interactive and aesthetic web experiences.  
+ 
 ---
 
 ### 🧩 Tech Stack
